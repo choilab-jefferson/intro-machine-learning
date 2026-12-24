@@ -4,8 +4,7 @@
 
 scikit-learn, regression, CV, ROC-AUC, clustering, image features, regularization, and ensembles.
 
-> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
-> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/machine-learning/#lecture-notes](https://qradiomics.com/courses/machine-learning/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 643 (Spring 2021)*
 
