@@ -2,23 +2,36 @@
 
 ## Introduction to Machine Learning with Python
 
-A hands-on, notebook-based open course covering scientific Python, linear regression, cross-validation and grid search, evaluation metrics, cluster analysis, and digital image processing for machine learning.
+scikit-learn, regression, CV, ROC-AUC, clustering, image features, regularization, and ensembles.
 
-> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals (e.g., IBM), or student records are included.
-> - Code: **MIT License**
-> - Narrative & diagrams: **CC BY 4.0**
-> - Course page: [https://qradiomics.com/courses/machine-learning/](https://qradiomics.com/courses/machine-learning/)
+> **Copyright & Open License:** All text, Python code, exercises, and generated figures in this repository are **newly authored original works** prepared for open public release. No third-party textbook text, publisher figures, vendor lab manuals, or student records are included.
+> - Code: **MIT License** · Narrative & diagrams: **CC BY 4.0**
+> - Web Lecture Notes: [https://qradiomics.com/courses/machine-learning/#lecture-notes](https://qradiomics.com/courses/machine-learning/#lecture-notes)
 > - *Historical curriculum reference: VSU CSCI 643 (Spring 2021)*
+
+
+### Module 1 — Supervised Foundations & Validation
 
 | Chapter | What you learn |
 |---|---|
-| [1. Scientific Python & scikit-learn](Chapter01_Scientific_Python_and_Sklearn.ipynb) | NumPy, Matplotlib, train/test split, sklearn API |
-| [2. Linear Regression & Supervised Learning](Chapter02_Linear_Regression_and_Modeling.ipynb) | OLS regression, residuals, R², train vs test error |
-| [3. Cross-Validation & Grid Search](Chapter03_Cross_Validation_and_Grid_Search.ipynb) | StratifiedKFold, Pipeline, preventing data leakage, GridSearchCV |
-| [4. Model Evaluation Metrics](Chapter04_Evaluation_Metrics.ipynb) | Confusion matrix, precision/recall/F1, ROC-AUC curve |
-| [5. Unsupervised Learning & Clustering](Chapter05_Cluster_Analysis.ipynb) | K-Means, elbow curve, silhouette score |
-| [6. Digital Image Processing for ML](Chapter06_Digital_Image_Processing_for_ML.ipynb) | 2D convolution, edge detection, simple image features |
-| [7. Regularization & Ensembles](Chapter07_Regularization_and_Ensembles.ipynb) | Ridge vs Lasso sparsity, Decision Tree vs Random Forest CV |
+| [Python & scikit-learn](Chapter01_Scientific_Python_and_Sklearn.ipynb) | Estimator API & stratified train/test split |
+| [Linear Regression](Chapter02_Linear_Regression_and_Modeling.ipynb) | OLS, RMSE, $R^2$, residual checks |
+| [CV & Grid Search](Chapter03_Cross_Validation_and_Grid_Search.ipynb) | `StratifiedKFold`, leak-free `Pipeline`, `GridSearchCV` |
+| [Evaluation Metrics](Chapter04_Evaluation_Metrics.ipynb) | Confusion matrix, precision/recall/F1, ROC-AUC |
+
+### Module 2 — Unsupervised & Imaging Features
+
+| Chapter | What you learn |
+|---|---|
+| [Cluster Analysis](Chapter05_Cluster_Analysis.ipynb) | K-Means, elbow inertia, silhouette score |
+| [Image Processing for ML](Chapter06_Digital_Image_Processing_for_ML.ipynb) | 2D convolution & Sobel edge magnitude |
+
+### Module 3 — Regularization & Ensembles
+
+| Chapter | What you learn |
+|---|---|
+| [Regularization: Ridge vs. Lasso](Chapter07_Regularization_Ridge_Lasso.ipynb) | L2 shrinkage vs. L1 sparse feature selection |
+| [Trees & Random Forests](Chapter08_Decision_Trees_and_Random_Forests.ipynb) | Stratified 5-fold CV ensemble comparison |
 
 ## Running the notebooks
 
@@ -26,15 +39,16 @@ A hands-on, notebook-based open course covering scientific Python, linear regres
 
 | Chapter | |
 |---|---|
-| 1. Scientific Python & scikit-learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter01_Scientific_Python_and_Sklearn.ipynb) |
-| 2. Linear Regression & Supervised Learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter02_Linear_Regression_and_Modeling.ipynb) |
-| 3. Cross-Validation & Grid Search | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter03_Cross_Validation_and_Grid_Search.ipynb) |
-| 4. Model Evaluation Metrics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter04_Evaluation_Metrics.ipynb) |
-| 5. Unsupervised Learning & Clustering | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter05_Cluster_Analysis.ipynb) |
-| 6. Digital Image Processing for ML | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter06_Digital_Image_Processing_for_ML.ipynb) |
-| 7. Regularization & Ensembles | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter07_Regularization_and_Ensembles.ipynb) |
+| Module 1: Python & scikit-learn | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter01_Scientific_Python_and_Sklearn.ipynb) |
+| Module 1: Linear Regression | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter02_Linear_Regression_and_Modeling.ipynb) |
+| Module 1: CV & Grid Search | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter03_Cross_Validation_and_Grid_Search.ipynb) |
+| Module 1: Evaluation Metrics | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter04_Evaluation_Metrics.ipynb) |
+| Module 2: Cluster Analysis | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter05_Cluster_Analysis.ipynb) |
+| Module 2: Image Processing for ML | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter06_Digital_Image_Processing_for_ML.ipynb) |
+| Module 3: Regularization: Ridge vs. Lasso | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter07_Regularization_Ridge_Lasso.ipynb) |
+| Module 3: Trees & Random Forests | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/choilab-jefferson/intro-machine-learning/blob/main/Chapter08_Decision_Trees_and_Random_Forests.ipynb) |
 
-Local execution is also supported:
+Local execution:
 
 ```bash
 git clone https://github.com/choilab-jefferson/intro-machine-learning.git
