@@ -10,7 +10,7 @@ scikit-learn, regression, CV, ROC-AUC, clustering, image features, regularizatio
 > - *Historical curriculum reference: VSU CSCI 643 (Spring 2021)*
 
 
-### Module 1 — Supervised Foundations & Validation
+### Module 1: Supervised Foundations & Validation
 
 | Chapter | What you learn |
 |---|---|
@@ -19,14 +19,14 @@ scikit-learn, regression, CV, ROC-AUC, clustering, image features, regularizatio
 | [CV & Grid Search](Chapter03_Cross_Validation_and_Grid_Search.ipynb) | `StratifiedKFold`, leak-free `Pipeline`, `GridSearchCV` |
 | [Evaluation Metrics](Chapter04_Evaluation_Metrics.ipynb) | Confusion matrix, precision/recall/F1, ROC-AUC |
 
-### Module 2 — Unsupervised & Imaging Features
+### Module 2: Unsupervised & Imaging Features
 
 | Chapter | What you learn |
 |---|---|
 | [Cluster Analysis](Chapter05_Cluster_Analysis.ipynb) | K-Means, elbow inertia, silhouette score |
 | [Image Processing for ML](Chapter06_Digital_Image_Processing_for_ML.ipynb) | 2D convolution & Sobel edge magnitude |
 
-### Module 3 — Regularization & Ensembles
+### Module 3: Regularization & Ensembles
 
 | Chapter | What you learn |
 |---|---|
