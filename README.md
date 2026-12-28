@@ -6,7 +6,6 @@ scikit-learn, regression, CV, ROC-AUC, clustering, image features, regularizatio
 
 > **License:** MIT (code) · CC BY 4.0 (text & diagrams)
 > - Web Lecture Notes: [https://qradiomics.com/courses/machine-learning/#lecture-notes](https://qradiomics.com/courses/machine-learning/#lecture-notes)
-> - *Historical curriculum reference: VSU CSCI 643 (Spring 2021)*
 
 
 ### Module 1: Supervised Foundations & Validation
